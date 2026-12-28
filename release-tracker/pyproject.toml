@@ -7,7 +7,9 @@ authors = [
     { name = "egjallow10", email = "egjallow10@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.169.1",
+]
 
 [project.scripts]
 release-tracker = "release_tracker:main"
@@ -15,3 +17,10 @@ release-tracker = "release_tracker:main"
 [build-system]
 requires = ["uv_build>=0.12.11,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
